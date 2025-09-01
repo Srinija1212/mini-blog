@@ -1,0 +1,10 @@
+# dependencies
+node_modules
+backend/node_modules
+mini-blog-frontend/node_modules
+
+# environment
+.env
+
+# build
+mini-blog-frontend/dist
